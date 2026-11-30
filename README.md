@@ -1,4 +1,4 @@
-# 📰 每日技术简报 (garss, 已收集2个RSS源, 生成时间: 2026-11-29 10:43:46)
+# 📰 每日技术简报 (garss, 已收集2个RSS源, 生成时间: 2026-11-30 11:00:41)
 
 基于 [garss](https://github.com/zhaoolee/garss) 改造，每日自动拉取 RSS 源并生成简报。
 
@@ -6,17 +6,17 @@
 
 | 源 | 最新内容 |
 | --- | --- |
-| **Hacker News Best** | [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)  2026-11-28 |
+| **Hacker News Best** | [Banned from Google?](https://bannedfromgoogle.com/)  2026-11-29 |
 
 ## 开源项目
 
 | 源 | 最新内容 |
 | --- | --- |
-| **GitHub Trending Python** | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) 🌈 2026-11-29 |
+| **GitHub Trending Python** | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) 🌈 2026-11-30 |
 
 ---
 
-## 🕶️ 今日值得看 (2026-11-29)
+## 🕶️ 今日值得看 (2026-11-30)
 
 1. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — GitHub Trending Python
 2. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — GitHub Trending Python
