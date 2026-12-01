@@ -1,4 +1,4 @@
-# 📰 每日技术简报 (garss, 已收集2个RSS源, 生成时间: 2026-11-30 11:00:41)
+# 📰 每日技术简报 (garss, 已收集2个RSS源, 生成时间: 2026-12-01 18:16:35)
 
 基于 [garss](https://github.com/zhaoolee/garss) 改造，每日自动拉取 RSS 源并生成简报。
 
@@ -6,17 +6,17 @@
 
 | 源 | 最新内容 |
 | --- | --- |
-| **Hacker News Best** | [Banned from Google?](https://bannedfromgoogle.com/)  2026-11-29 |
+| **Hacker News Best** | [Best Buy Putting 4K UHD Discs Back on Store Shelves](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/)  2026-11-30 |
 
 ## 开源项目
 
 | 源 | 最新内容 |
 | --- | --- |
-| **GitHub Trending Python** | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) 🌈 2026-11-30 |
+| **GitHub Trending Python** | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) 🌈 2026-12-01 |
 
 ---
 
-## 🕶️ 今日值得看 (2026-11-30)
+## 🕶️ 今日值得看 (2026-12-01)
 
 1. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — GitHub Trending Python
 2. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — GitHub Trending Python
@@ -36,13 +36,12 @@
 16. [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) — GitHub Trending Python
 17. [superdesigndev/treg](https://github.com/superdesigndev/treg) — GitHub Trending Python
 18. [p-e-w/heretic](https://github.com/p-e-w/heretic) — GitHub Trending Python
-19. [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) — GitHub Trending Python
-20. [github/spec-kit](https://github.com/github/spec-kit) — GitHub Trending Python
-21. [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) — GitHub Trending Python
-22. [odoo/odoo](https://github.com/odoo/odoo) — GitHub Trending Python
-23. [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) — GitHub Trending Python
-24. [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) — GitHub Trending Python
+19. [github/spec-kit](https://github.com/github/spec-kit) — GitHub Trending Python
+20. [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) — GitHub Trending Python
+21. [odoo/odoo](https://github.com/odoo/odoo) — GitHub Trending Python
+22. [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) — GitHub Trending Python
+23. [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) — GitHub Trending Python
 
 ---
 
-共 **24** 篇今日新文章，来自 **2** 个 RSS 源。
+共 **23** 篇今日新文章，来自 **2** 个 RSS 源。
