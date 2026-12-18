@@ -1,4 +1,4 @@
-# 📰 每日技术简报 (garss, 已收集2个RSS源, 生成时间: 2026-12-17 09:58:17)
+# 📰 每日技术简报 (garss, 已收集2个RSS源, 生成时间: 2026-12-18 09:04:17)
 
 基于 [garss](https://github.com/zhaoolee/garss) 改造，每日自动拉取 RSS 源并生成简报。
 
@@ -6,17 +6,17 @@
 
 | 源 | 最新内容 |
 | --- | --- |
-| **Hacker News Best** | [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814)  2026-12-16 |
+| **Hacker News Best** | [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)  2026-12-17 |
 
 ## 开源项目
 
 | 源 | 最新内容 |
 | --- | --- |
-| **GitHub Trending Python** | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) 🌈 2026-12-17 |
+| **GitHub Trending Python** | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) 🌈 2026-12-18 |
 
 ---
 
-## 🕶️ 今日值得看 (2026-12-17)
+## 🕶️ 今日值得看 (2026-12-18)
 
 1. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — GitHub Trending Python
 2. [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) — GitHub Trending Python
