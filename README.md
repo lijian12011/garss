@@ -1,4 +1,4 @@
-# 📰 每日技术简报 (garss, 已收集2个RSS源, 生成时间: 2026-12-24 10:01:26)
+# 📰 每日技术简报 (garss, 已收集2个RSS源, 生成时间: 2026-12-25 09:58:16)
 
 基于 [garss](https://github.com/zhaoolee/garss) 改造，每日自动拉取 RSS 源并生成简报。
 
@@ -6,17 +6,17 @@
 
 | 源 | 最新内容 |
 | --- | --- |
-| **Hacker News Best** | [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707)  2026-12-23 |
+| **Hacker News Best** | [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477)  2026-12-24 |
 
 ## 开源项目
 
 | 源 | 最新内容 |
 | --- | --- |
-| **GitHub Trending Python** | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) 🌈 2026-12-24 |
+| **GitHub Trending Python** | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) 🌈 2026-12-25 |
 
 ---
 
-## 🕶️ 今日值得看 (2026-12-24)
+## 🕶️ 今日值得看 (2026-12-25)
 
 1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) — GitHub Trending Python
 2. [google/GNM](https://github.com/google/GNM) — GitHub Trending Python
